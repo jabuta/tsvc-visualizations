@@ -1,0 +1,14 @@
+{
+  "name": "tsvc-visualizations",
+  "version": "1.0.0",
+  "description": "Playwright screenshot tooling for TSVC chart visualizations",
+  "scripts": {
+    "screenshot": "node screenshot.js",
+    "validate": "node validate-html.js html/"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2",
+    "@fortawesome/fontawesome-free": "^7.2.0",
+    "sharp": "^0.33.5"
+  }
+}
